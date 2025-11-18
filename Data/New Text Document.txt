@@ -1,0 +1,16 @@
+          Mac Address Table
+-------------------------------------------
+
+Vlan    Mac Address       Type        Ports
+----    -----------       --------    -----
+
+  10    0001.c978.9b03    DYNAMIC     Gig0/1
+  10    0002.4a2c.08bd    STATIC      Fa0/5
+  10    00e0.a363.e636    STATIC      Fa0/1
+  20    0001.c978.9b03    DYNAMIC     Gig0/1
+  20    00d0.d3c5.4e18    STATIC      Fa0/2
+  30    0001.c978.9b03    DYNAMIC     Gig0/1
+  30    0009.7cac.4d43    STATIC      Fa0/4
+  40    0001.c978.9b03    DYNAMIC     Gig0/1
+  40    0030.f256.67d3    STATIC      Fa0/3
+  99    0001.c978.9b03    DYNAMIC     Gig0/1
